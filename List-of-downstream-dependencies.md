@@ -1,0 +1,20 @@
+## List of browsers including HTTPS Everywhere by default
+
+*Last check for versions: 2017.1.12*
+
+|  Browser    | HTTPS Everywhere | Source code |
+|-------------|------------------|-------------|
+| Gnu Icecat  | 5.2.21           | [Link](https://git.savannah.gnu.org/cgit/gnuzilla.git/tree/data/extensions/https-everywhere-eff@eff.org) |
+| PureBrowser | 5.2.8            | [Tracking issue](https://tracker.pureos.net/T147) |
+| Tor Browser | 2017.11.21       | [Link](https://gitweb.torproject.org/https-everywhere.git/) |
+
+## List of browsers shipping a modified version of HTTPS Everywhere
+
+- [Brave browser](https://www.brave.com/how-brave-works-for-you/)
+- [Tenta browser](https://github.com/tenta-browser/go-https-everywhere)
+
+## Rulesets downstream dependencies
+
+- [Cloudflare](https://blog.cloudflare.com/encryption-week/)
+- [Duckduckgo search engine](https://www.eff.org/deeplinks/2010/10/search-engines-protect-privacy-outbound-https)
+- [Libhttpseverywere](https://github.com/grindhold/libhttpseverywhere)
