@@ -1,6 +1,6 @@
 ## List of browsers including HTTPS Everywhere by default
 
-*Last check for versions: 2017.1.12*
+*Last check for versions: 2017.12.1*
 
 |  Browser    | HTTPS Everywhere | Source code |
 |-------------|------------------|-------------|
