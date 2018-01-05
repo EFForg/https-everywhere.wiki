@@ -18,6 +18,7 @@
 - [Cloudflare](https://blog.cloudflare.com/encryption-week/)
 - [Duckduckgo search engine](https://www.eff.org/deeplinks/2010/10/search-engines-protect-privacy-outbound-https)
 - [Libhttpseverywere](https://github.com/grindhold/libhttpseverywhere)
+- [High-level programmatic access to the HTTPS Everywhere rules](https://git.yori.cc/https-everywhere-else/https-everywhere-rules)
 
 ## Meta-discussion for this page
 
