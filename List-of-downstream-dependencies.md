@@ -10,7 +10,7 @@
 
 ## List of browsers shipping a modified version of HTTPS Everywhere
 
-- [Brave browser](https://www.brave.com/how-brave-works-for-you/)
+- [Brave browser](https://github.com/brave/https-everywhere-builder)
 - [Tenta browser](https://github.com/tenta-browser/go-https-everywhere)
 
 ## Rulesets downstream dependencies
