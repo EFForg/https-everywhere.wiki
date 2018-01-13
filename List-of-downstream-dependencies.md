@@ -8,18 +8,24 @@
 | PureBrowser | 5.2.8            | [Tracking issue](https://tracker.pureos.net/T147) |
 | Tor Browser | 2017.11.21       | [Link](https://gitweb.torproject.org/https-everywhere.git/) |
 
+
 ## List of browsers shipping a modified version of HTTPS Everywhere
 
 - [Brave browser](https://github.com/brave/https-everywhere-builder)
 - [Tenta browser](https://github.com/tenta-browser/go-https-everywhere)
+- [Gnome Web (via libhttpseverywhere)](https://wiki.gnome.org/Apps/Web/Roadmap/Security)
 
 ## Rulesets downstream dependencies
 
 - [Cloudflare](https://blog.cloudflare.com/encryption-week/)
 - [Duckduckgo search engine](https://www.eff.org/deeplinks/2010/10/search-engines-protect-privacy-outbound-https)
-- [Libhttpseverywere](https://github.com/grindhold/libhttpseverywhere)
+
+## Libraries
+
+- [libhttpseverywhere: C library for HTTPS Everywhere](https://git.gnome.org/browse/libhttpseverywhere)
 - [High-level programmatic access to the HTTPS Everywhere rules](https://git.yori.cc/https-everywhere-else/https-everywhere-rules)
 - [Go implementation of HTTPS Everywhere](https://github.com/getlantern/httpseverywhere)
+- [Lisp implementation of HTTPS Everywhere](https://github.com/TBRSS/cl-https-everywhere)
 
 ## Meta-discussion for this page
 
