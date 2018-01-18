@@ -4,7 +4,7 @@ This Wiki page aims to provide basic statistics on the rulesets used by HTTPS Ev
 
 ## Statistics
 
-Last updated: 2017.12.23
+Last updated: 2018.01.18
 
 ### `ruleset`
 | `tag` | `platform` | `# platform` |  `default_off` | `# default_off` |
