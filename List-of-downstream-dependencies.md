@@ -15,6 +15,10 @@
 - [Tenta browser](https://github.com/tenta-browser/go-https-everywhere)
 - [Gnome Web (via libhttpseverywhere)](https://wiki.gnome.org/Apps/Web/Roadmap/Security)
 
+## WebExtensions using HTTPS Everywhere rules
+
+- [Duckduckgo Privacy Essentials](https://github.com/duckduckgo/duckduckgo-privacy-extension/blob/f905d6cc95cf9c04402c58c4f75b9ed6bbc8304f/shared/js/background.js)
+
 ## Rulesets downstream dependencies
 
 - [Cloudflare](https://blog.cloudflare.com/encryption-week/)
