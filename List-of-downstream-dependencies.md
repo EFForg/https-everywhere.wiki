@@ -1,12 +1,12 @@
 ## List of browsers including HTTPS Everywhere by default
 
-*Last check for versions: 2017.12.1*
+*Last check for versions: 2018.3.3*
 
 |  Browser    | HTTPS Everywhere | Source code |
 |-------------|------------------|-------------|
-| Gnu Icecat  | 5.2.21           | [Link](https://git.savannah.gnu.org/cgit/gnuzilla.git/tree/data/extensions/https-everywhere-eff@eff.org) |
+| Gnu Icecat  | 2018.1.29        | [Link](https://git.savannah.gnu.org/cgit/gnuzilla.git/tree/data/extensions/https-everywhere@eff.org) |
 | PureBrowser | 5.2.8            | [Tracking issue](https://tracker.pureos.net/T147) |
-| Tor Browser | 2017.11.21       | [Link](https://gitweb.torproject.org/https-everywhere.git/) |
+| Tor Browser | 2012.2.26        | [Link](https://gitweb.torproject.org/https-everywhere.git/) |
 
 
 ## List of browsers shipping a modified version of HTTPS Everywhere
