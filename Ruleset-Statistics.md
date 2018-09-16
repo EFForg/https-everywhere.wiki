@@ -1,6 +1,6 @@
 ## Background
 
-This Wiki page aims to provide basic statistics on the rulesets used by HTTPS Everywhere. The statistics will be updated for the first release every month (usually within days after a release is made).
+This Wiki page aims to provide basic statistics on the rulesets used by HTTPS Everywhere.
 
 ## Statistics
 
