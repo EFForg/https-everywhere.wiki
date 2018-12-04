@@ -18,6 +18,7 @@
 ## WebExtensions using HTTPS Everywhere rules
 
 - [Duckduckgo Privacy Essentials](https://github.com/duckduckgo/duckduckgo-privacy-extension/blob/f905d6cc95cf9c04402c58c4f75b9ed6bbc8304f/shared/js/background.js)
+- [HTTPS4All](https://itunes.apple.com/gb/app/https4all/id1305430042?mt=8): HTTPS-Everywhere fork for iOS Safari
 
 ## Rulesets downstream dependencies
 
