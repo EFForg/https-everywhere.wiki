@@ -5,7 +5,7 @@
 |  Browser    | HTTPS Everywhere | Source code |
 |-------------|------------------|-------------|
 | Gnu Icecat  | 2018.10.31       | [Link](https://git.savannah.gnu.org/cgit/gnuzilla.git/tree/data/extensions/https-everywhere@eff.org) |
-| PureBrowser | 5.2.8            | [Tracking issue](https://tracker.pureos.net/T147) |
+| PureBrowser | 2019.1.31            | [Link](https://repo.pureos.net/pureos/pool/main/h/https-everywhere/), [Tracking issue](https://tracker.pureos.net/T147) |
 | Tor Browser | 2019.5.2.1       | [Link](https://gitweb.torproject.org/https-everywhere.git/) |
 
 
