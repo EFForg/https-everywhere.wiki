@@ -1,12 +1,12 @@
 ## List of browsers including HTTPS Everywhere by default
 
-*Last check for versions: 2019.5.3*
+*Last check for versions: 2019.11.7*
 
 |  Browser    | HTTPS Everywhere | Source code |
 |-------------|------------------|-------------|
 | Gnu Icecat  | 2018.10.31       | [Link](https://git.savannah.gnu.org/cgit/gnuzilla.git/tree/data/extensions/https-everywhere@eff.org) |
 | PureBrowser | 2019.1.31            | [Link](https://repo.pureos.net/pureos/pool/main/h/https-everywhere/), [Tracking issue](https://tracker.pureos.net/T147) |
-| Tor Browser | 2019.5.2.1       | [Link](https://gitweb.torproject.org/https-everywhere.git/) |
+| Tor Browser | 2019.11.7       | [Link](https://gitweb.torproject.org/https-everywhere.git/) |
 
 
 ## List of browsers shipping a modified version of HTTPS Everywhere
@@ -31,6 +31,7 @@
 - [High-level programmatic access to the HTTPS Everywhere rules](https://git.yori.cc/https-everywhere-else/https-everywhere-rules)
 - [Go implementation of HTTPS Everywhere](https://github.com/getlantern/httpseverywhere)
 - [Lisp implementation of HTTPS Everywhere](https://github.com/TBRSS/cl-https-everywhere)
+- [Rust LibCore for Ruleset Fetch](https://github.com/EFForg/https-everywhere-lib-core/)
 
 ## Meta-discussion for this page
 
