@@ -8,7 +8,6 @@
 | PureBrowser | 2019.1.31            | [Link](https://repo.pureos.net/pureos/pool/main/h/https-everywhere/), [Tracking issue](https://tracker.pureos.net/T147) |
 | Tor Browser | 2019.11.7       | [Link](https://gitweb.torproject.org/https-everywhere.git/) |
 
-
 ## List of browsers shipping a modified version of HTTPS Everywhere
 
 - [Brave browser](https://github.com/brave/https-everywhere-builder)
