@@ -31,6 +31,7 @@
 - [Go implementation of HTTPS Everywhere](https://github.com/getlantern/httpseverywhere)
 - [Lisp implementation of HTTPS Everywhere](https://github.com/TBRSS/cl-https-everywhere)
 - [Rust LibCore for Ruleset Fetch](https://github.com/EFForg/https-everywhere-lib-core/)
+- [Python implementation of HTTPS Everywhere](https://github.com/jayvdb/https-everywhere-py)
 
 ## Meta-discussion for this page
 
