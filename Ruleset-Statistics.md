@@ -7,6 +7,7 @@ This Wiki page aims to provide basic statistics on the rulesets used by HTTPS Ev
 ### `ruleset`
 | `tag` | `platform` | `# platform` |  `default_off` | `# default_off` |
 | :---: | :---: | :---: |  :---: |  :---: | 
+| 2020.3.16 | 1099 | 1 | 5259 | 86 |
 | 2019.11.7 | 1106 | 1 | 5287 | 87 |
 | 2019.6.4 | 1123 | 1 | 5338 | 88 |
 | 2019.5.2.1 | 1126 | 1 | 5360 | 89 |
@@ -16,6 +17,7 @@ This Wiki page aims to provide basic statistics on the rulesets used by HTTPS Ev
 ### `platform`
 | `tag` | `mixedcontent` | `cacert` | `cacert mixedcontent` | 
 | :---: | :---: | :---: |  :---: |
+| 2020.3.16 | 1099 | 0 | 0 |
 | 2019.11.7 | 1106 | 0 | 0 |
 | 2019.6.4 | 1123 | 0 | 0 |
 | 2019.5.2.1 | 1126 | 0 | 0 |
@@ -25,6 +27,7 @@ This Wiki page aims to provide basic statistics on the rulesets used by HTTPS Ev
 ### `default_off`
 | `tag` | `failed ruleset test` |
 | :---: | :---: |
+| 2020.3.16 | 3649 |
 | 2019.11.7 | 3668 |
 | 2019.6.4 | 3706 |
 | 2019.5.2.1 | 3720 |
@@ -34,6 +37,7 @@ This Wiki page aims to provide basic statistics on the rulesets used by HTTPS Ev
 ### `target`
 | `tag` | `target` | `#target` | `target (*.)` | `target (.*)` | `dup. target` |
 | :---: | :---: | :---: |  :---: |  :---: | :---: |
+| 2020.3.16 | 161745 | 62274 | 1542 | 63 | 126 |
 | 2019.11.7 | 160462 | 62157 | 1552 | 63 | 132 |
 | 2019.6.4 | 153312 | 61778 | 3066 | 63 | 109 |
 | 2019.5.2.1 | 152768 | 61762 | 3102 | 63 | 109 |
@@ -43,6 +47,7 @@ This Wiki page aims to provide basic statistics on the rulesets used by HTTPS Ev
 ### `exclusion`
 | `tag` | `exclusion` | `# exclusion` | `exclusion (?!)` |
 | :---: | :---: | :---: |  :---: |
+| 2020.3.16 | 2445 | 2434 | 1022 |
 | 2019.11.7 | 2466 | 2455 | 1038 |
 | 2019.6.4 | 2493 | 2482 | 1055 |
 | 2019.5.2.1 | 2500 | 2489 | 1059 |
@@ -52,6 +57,7 @@ This Wiki page aims to provide basic statistics on the rulesets used by HTTPS Ev
 ### `securecookie`
 | `tag` | `securecookie` | `# securecookie` | 
 | :---: | :---: | :---: |
+| 2020.3.16 | 15095 | 7536 |
 | 2019.11.7 | 15045 | 7557 |
 | 2019.6.4 | 14979 | 7639 |
 | 2019.5.2.1 | 14990 | 7683 |
@@ -61,6 +67,7 @@ This Wiki page aims to provide basic statistics on the rulesets used by HTTPS Ev
 ### `rule`
 | `tag` | `rule` | `#rule` |
 | :---: | :---: | :---: |
+| 2020.3.16 | 32369 | 10922 |
 | 2019.11.7 | 32351 | 11055 |
 | 2019.6.4 | 32144 | 11818 |
 | 2019.5.2.1 | 32158 | 11894 |
