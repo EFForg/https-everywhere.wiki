@@ -1,1 +1,1 @@
-Samle
+Maintainers
