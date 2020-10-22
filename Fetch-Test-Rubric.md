@@ -37,6 +37,9 @@ https://github.com/benjsc/splitpatch
 
 1. `scp` Patch File from server
 2. Apply patch file to patch branch locally
+
   `git apply --check patch`
+
   `git apply patch`
-4. Amend test coverage and lingering ruleset reference
+
+3. Amend test coverage and lingering ruleset reference
