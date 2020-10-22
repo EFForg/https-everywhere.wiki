@@ -1,3 +1,16 @@
+Welcome to the HTTPS Everywhere Wiki! This wiki is used for public planning, ruleset Stats, maintainer tips, and guides that pertain to toolchain testing
+
+## Useful  information
+
+Incorporates HTTPS Everywhere Rulesets and Resources
 * [Downstream Dependencies](https://github.com/EFForg/https-everywhere/wiki/List-of-downstream-dependencies)
 * [Ruleset Statistics](https://github.com/EFForg/https-everywhere/wiki/Ruleset-Statistics)
+
+### Planning
+
+**Timeline for 2020**
 * [HTTPS Everywhere Timeline](https://github.com/EFForg/https-everywhere/wiki/HTTPS-Everywhere-2020-Plans)
+
+Current Projects of Focus
+https://github.com/EFForg/https-everywhere/projects
+
