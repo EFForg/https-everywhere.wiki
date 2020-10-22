@@ -1,6 +1,6 @@
 Welcome to the HTTPS Everywhere Wiki! This wiki is used for public planning, ruleset Stats, maintainer tips, and guides that pertain to toolchain testing
 
-## Useful  information
+### Useful  information
 
 Incorporates HTTPS Everywhere Rulesets and Resources
 * [Downstream Dependencies](https://github.com/EFForg/https-everywhere/wiki/List-of-downstream-dependencies)
