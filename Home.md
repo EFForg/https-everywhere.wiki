@@ -8,9 +8,26 @@ Incorporates HTTPS Everywhere Rulesets and Resources
 
 ### Planning
 
-**Timeline for 2020**
-* [HTTPS Everywhere Timeline](https://github.com/EFForg/https-everywhere/wiki/HTTPS-Everywhere-2020-Plans)
+* Timeline for 2020
 
-Current Projects of Focus
-https://github.com/EFForg/https-everywhere/projects
+  [HTTPS Everywhere Timeline](https://github.com/EFForg/https-everywhere/wiki/HTTPS-Everywhere-2020-Plans)
 
+* Current Projects of Focus:
+
+  https://github.com/EFForg/https-everywhere/projects
+
+### Maintainer Tips and Information
+
+Especially helpful if you are a new maintainer!
+
+* Code of Conduct:
+
+  https://www.eff.org/pages/eppcode
+
+* Sample Responses:
+
+  https://github.com/EFForg/https-everywhere/wiki/New-Maintainers:-Sample-Responses-for-Maintainers
+
+* Helpful Pull Request Queries:
+
+  https://github.com/EFForg/https-everywhere/wiki/New-Maintainers:-Helpful-Pull-Request-Search-Queries
