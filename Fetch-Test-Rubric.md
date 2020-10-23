@@ -26,7 +26,7 @@ To log into container while process is running:
 
       Example: https://github.com/EFForg/https-everywhere/pull/19004
 
-## After Test is run
+## After Test Processing
 - `git checkout -b patch`
 
 - `git format-patch master --stdout > /patch/diff.patch`
