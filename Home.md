@@ -3,7 +3,7 @@ Welcome to the HTTPS Everywhere Wiki! This wiki is used for public planning, rul
 ### Useful  information
 
 Incorporates HTTPS Everywhere Rulesets and Resources
-* [Downstream Dependencies](https://github.com/EFForg/https-everywhere/wiki/List-of-downstream-dependencies)
+* [Downstream Dependencies](https://github.com/EFForg/https-everywhere/wiki/List-of-Downstream-Dependencies-and-Unofficial-Support)
 * [Ruleset Statistics](https://github.com/EFForg/https-everywhere/wiki/Ruleset-Statistics)
 
 ### Planning
