@@ -1,4 +1,4 @@
-Welcome to the HTTPS Everywhere Wiki! This wiki is used for public planning, ruleset Stats, maintainer tips, and guides that pertain to toolchain testing
+Welcome to the HTTPS Everywhere Wiki! This wiki is used for public planning, ruleset statistics, maintainer tips, and guides that pertain to toolchain testing
 
 ### Useful  information
 
