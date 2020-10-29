@@ -25,6 +25,7 @@ To log into container while process is running:
 - [ ] Update Tor Browser User agent in `http.checker.config`
 
       Example: https://github.com/EFForg/https-everywhere/pull/19004
+- [ ] Make sure [Allowlist](https://github.com/EFForg/https-everywhere/blob/master/utils/ruleset-allowlist.csv) is up to date and accounts for [onions](https://blog.torproject.org/cooking-onions-names-your-onions) especially
 
 ## After Test Processing
 - `git checkout -b patch`
