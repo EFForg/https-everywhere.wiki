@@ -17,6 +17,3 @@ https://github.com/EFForg/https-everywhere/wiki/Fetch-Test-Rubric
 - [ ] [Amend Check Rules Script for Future Fetch Tests](https://github.com/EFForg/https-everywhere/issues/19714)
 
 - [ ] [Travis fetch test should not pass for revoked certificates](https://github.com/EFForg/https-everywhere/issues/19330)
-
-- [ ] Review https://github.com/EFForg/https-everywhere/issues/19330
-
