@@ -10,7 +10,7 @@ Incorporates HTTPS Everywhere Rulesets and Resources
 
 * Timeline for 2021
 
-  [HTTPS Everywhere Timeline](https://github.com/EFForg/https-everywhere/wiki/HTTPS-Everywhere-2020-Plans)
+  [HTTPS Everywhere Timeline](https://github.com/EFForg/https-everywhere/wiki/HTTPS-Everywhere-2021-Plans)
 
 * Current Projects of Focus:
 
