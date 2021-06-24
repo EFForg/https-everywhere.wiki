@@ -2,7 +2,10 @@
 
 |  Estimated Month | Task | Status | Related Notes
 |-------------|------------------|-------------|-------------|
-| |  |  |  |
+| April | Smarter Encryption Deployment | Complete | [Link](https://www.eff.org/deeplinks/2021/04/https-everywhere-now-uses-duckduckgos-smarter-encryption) |
+| May | End Adding New Crowdsourced Rulesets | Complete | [Link](https://github.com/EFForg/https-everywhere/issues/20075)
+| October | Deprecate HTTPS Everywhere Original Rulesets | In Progress | [Link](https://github.com/EFForg/https-everywhere/issues/17820) |
+| On Hold | MV3 Extension Dev | Hold | [Tentative on dNR API stabillity](https://developer.chrome.com/extensions/declarativeNetRequest), [Conversation in Repo](https://github.com/EFForg/https-everywhere/issues/17268). [Project Board](https://github.com/EFForg/https-everywhere/projects/13)|
 
 ### 2020
 
